@@ -1,5 +1,9 @@
 # 🔍 Automated Compliance Auditor
 
+> **Repository Scope — Sanitized Architecture & Methodology Case Study**
+> This repository documents production architecture, controls, and repeatable methodology only. Proprietary implementation code, client data, credentials, and internal hosts are intentionally excluded. Directory trees and CLI examples below illustrate the reference design blueprint.
+
+
 > LLM-powered compliance automation platform that auto-answers security questionnaires, monitors multi-framework compliance (ISO 27001, SOC 2, GDPR, CCPA, DPDPA), and streamlines TPRM workflows.
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org/)
