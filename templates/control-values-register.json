@@ -1,0 +1,10 @@
+{
+  "password_min_length": 12,
+  "mfa_required": true,
+  "audit_log_retention_days": 365,
+  "critical_vuln_sla_days": 7,
+  "high_vuln_sla_days": 30,
+  "dr_test_cadence": "Annual",
+  "cert_in_breach_notice_hours": 6,
+  "dpdpa_gdpr_breach_notice_hours": 72
+}
